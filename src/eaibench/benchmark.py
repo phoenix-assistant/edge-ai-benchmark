@@ -1,13 +1,11 @@
 """Benchmark runner - orchestrates model evaluation."""
 
 import logging
-from typing import Optional
 
-from rich.progress import Progress
 
 from eaibench.models import BenchmarkConfig, ModelResult, TaskType
 from eaibench.registry import get_model_info
-from eaibench.providers.base import BaseProvider, ProviderResponse
+from eaibench.providers.base import BaseProvider
 from eaibench.providers.ollama import OllamaProvider
 from eaibench.providers.openai import OpenAIProvider
 from eaibench.providers.anthropic import AnthropicProvider

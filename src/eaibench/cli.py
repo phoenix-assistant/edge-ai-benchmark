@@ -1,7 +1,6 @@
 """CLI entry point for eaibench."""
 
 import json
-import time
 from pathlib import Path
 from typing import Optional
 

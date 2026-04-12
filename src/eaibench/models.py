@@ -45,7 +45,6 @@ class HardwareInfo(BaseModel):
 
     def to_rich(self):
         from rich.panel import Panel
-        from rich.text import Text
 
         lines = [
             f"Platform:    {self.platform}",
